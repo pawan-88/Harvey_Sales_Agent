@@ -1,0 +1,13 @@
+# Local run logs and outputs
+step*-log.txt
+step*-check.txt
+step*-test.txt
+
+# Secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
